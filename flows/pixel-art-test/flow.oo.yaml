@@ -1,0 +1,13 @@
+title: "Pixel Art Generator Test"
+nodes:
+  - node_id: pixel-art-generator#1
+    task: self::pixel-art-generator
+    inputs_from:
+      - handle: input_image
+        value: /oomol-driver/oomol-storage/tmpssq4348m.png
+      - handle: pixel_size
+        value: 8
+      - handle: color_reduction
+        value: 16
+      - handle: output_path
+        value: "/oomol-driver/oomol-storage/pixel-art-output.png"

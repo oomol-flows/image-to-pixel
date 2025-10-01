@@ -1,0 +1,13 @@
+version: 0.0.1
+scripts:
+  # Script executed when the container is first loaded
+  # eg: bootstrap: poetry add pandas
+  bootstrap: |
+    npm install
+    poetry install --no-root
+name: image-to-pixel
+repository: https://github.com/oomol-flows/image-to-pixel.git
+releaseNotes: init
+icon: ./icon.png
+displayName: "%image-to-pixel%"
+description: "%key1%"
