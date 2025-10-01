@@ -1,4 +1,11 @@
 {
   "image-to-pixel": "Image to Pixel",
-  "key1": "A simple and intuitive image processing tool that can transform ordinary photos into pixel art style images. It is perfect for creating retro-style graphics, game assets, or artistic effects, without any programming knowledge required."
+  "key1": "A simple and intuitive image processing tool that can transform ordinary photos into pixel art style images. It is perfect for creating retro-style graphics, game assets, or artistic effects, without any programming knowledge required.",
+  "pixel-art-generator-test": "Pixel Art Generator Test",
+  "pixel-art-generator": "Pixel Art Generator",
+  "convert-regular-images-into-pixel-art-style-with-customizable-pi": "Convert regular images into pixel art style with customizable pixel size and color reduction",
+  "input-image-file-to-convert-to-pixel-art-style": "Input image file to convert to pixel art style",
+  "size-of-each-pixel-block-higher-more-pixelated": "Size of each pixel block (higher = more pixelated)",
+  "number-of-colors-in-the-final-image-lower-more-simplified": "Number of colors in the final image (lower = more simplified)",
+  "output-path-for-the-generated-pixel-art-image": "Output path for the generated pixel art image"
 }

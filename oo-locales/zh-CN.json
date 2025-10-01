@@ -1,4 +1,11 @@
 {
   "image-to-pixel": "图像转像素",
-  "key1": "一个简单直观的图像处理工具，可将普通照片转换为像素艺术风格的图像。非常适合创建复古风格图形、游戏素材或艺术效果，无需任何编程知识。"
+  "key1": "一个简单直观的图像处理工具，可将普通照片转换为像素艺术风格的图像。非常适合创建复古风格图形、游戏素材或艺术效果，无需任何编程知识。",
+  "pixel-art-generator-test": "像素艺术生成器测试",
+  "pixel-art-generator": "像素艺术生成器",
+  "convert-regular-images-into-pixel-art-style-with-customizable-pi": "将普通图像转换为像素艺术风格，并可自定义像素大小和颜色数量",
+  "input-image-file-to-convert-to-pixel-art-style": "输入图像文件以转换为像素艺术风格",
+  "size-of-each-pixel-block-higher-more-pixelated": "每个像素块的大小（数值越大，像素化效果越明显）",
+  "number-of-colors-in-the-final-image-lower-more-simplified": "最终图像中的颜色数量（数值越低 = 越简化）",
+  "output-path-for-the-generated-pixel-art-image": "生成的像素艺术图像的输出路径"
 }

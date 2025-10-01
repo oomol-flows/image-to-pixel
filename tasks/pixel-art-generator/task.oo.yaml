@@ -1,6 +1,6 @@
 inputs_def:
   - handle: input_image
-    description: "Input image file to convert to pixel art style"
+    description: "%input-image-file-to-convert-to-pixel-art-style%"
     json_schema:
       type: string
       ui:widget: file
@@ -17,7 +17,7 @@ inputs_def:
     nullable: false
 
   - handle: pixel_size
-    description: "Size of each pixel block (higher = more pixelated)"
+    description: "%size-of-each-pixel-block-higher-more-pixelated%"
     json_schema:
       type: number
       minimum: 2
@@ -26,7 +26,7 @@ inputs_def:
     nullable: false
 
   - handle: color_reduction
-    description: "Number of colors in the final image (lower = more simplified)"
+    description: "%number-of-colors-in-the-final-image-lower-more-simplified%"
     json_schema:
       type: number
       minimum: 2
@@ -35,7 +35,7 @@ inputs_def:
     nullable: false
 
   - handle: output_path
-    description: "Output path for the generated pixel art image"
+    description: "%output-path-for-the-generated-pixel-art-image%"
     json_schema:
       type: string
       ui:widget: save
@@ -67,6 +67,6 @@ executor:
     entry: __init__.py
     spawn: false
 
-title: "Pixel Art Generator"
+title: "%pixel-art-generator%"
 icon: ":carbon:image:"
-description: "Convert regular images into pixel art style with customizable pixel size and color reduction"
+description: "%convert-regular-images-into-pixel-art-style-with-customizable-pi%"

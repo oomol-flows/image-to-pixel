@@ -1,15 +1,13 @@
 #region generated meta
 import typing
-
 class Inputs(typing.TypedDict):
     input_image: str
     pixel_size: float
     color_reduction: float
     output_path: str
-
 class Outputs(typing.TypedDict):
-    output_image: str
-    success: bool
+    output_image: typing.NotRequired[str]
+    success: typing.NotRequired[bool]
 #endregion
 
 from oocana import Context
